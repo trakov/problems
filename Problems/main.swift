@@ -1,1 +1,1 @@
-MaximumNumberofItemsFromSaleII().tests()
+ProcessRestrictedFriendRequests().tests()
