@@ -196,6 +196,7 @@
 		8F3E094D30B95F3200384AE1 /* MaximumNumberofItemsFromSaleI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F3E094C30B95F3200384AE1 /* MaximumNumberofItemsFromSaleI.swift */; };
 		8F3E094F30BAC5D600384AE1 /* MaximumNumberofItemsFromSaleII.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F3E094E30BAC5D600384AE1 /* MaximumNumberofItemsFromSaleII.swift */; };
 		8F3E095130BC854300384AE1 /* ProcessRestrictedFriendRequests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F3E095030BC854300384AE1 /* ProcessRestrictedFriendRequests.swift */; };
+		8F3E095330BD3DEA00384AE1 /* ApplyDiscountEverynOrders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F3E095230BD3DEA00384AE1 /* ApplyDiscountEverynOrders.swift */; };
 		8F41111F2AC29FB7001E0804 /* RemoveDuplicateLetters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F41111E2AC29FB7001E0804 /* RemoveDuplicateLetters.swift */; };
 		8F4111212AC2A376001E0804 /* SmallestSubsequenceOfDistinctCharacters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F4111202AC2A376001E0804 /* SmallestSubsequenceOfDistinctCharacters.swift */; };
 		8F4111242AC3F4D5001E0804 /* DecodedStringAtIndex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F4111232AC3F4D5001E0804 /* DecodedStringAtIndex.swift */; };
@@ -1766,6 +1767,7 @@
 		8F3E094C30B95F3200384AE1 /* MaximumNumberofItemsFromSaleI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaximumNumberofItemsFromSaleI.swift; sourceTree = "<group>"; };
 		8F3E094E30BAC5D600384AE1 /* MaximumNumberofItemsFromSaleII.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaximumNumberofItemsFromSaleII.swift; sourceTree = "<group>"; };
 		8F3E095030BC854300384AE1 /* ProcessRestrictedFriendRequests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessRestrictedFriendRequests.swift; sourceTree = "<group>"; };
+		8F3E095230BD3DEA00384AE1 /* ApplyDiscountEverynOrders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplyDiscountEverynOrders.swift; sourceTree = "<group>"; };
 		8F41111E2AC29FB7001E0804 /* RemoveDuplicateLetters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoveDuplicateLetters.swift; sourceTree = "<group>"; };
 		8F4111202AC2A376001E0804 /* SmallestSubsequenceOfDistinctCharacters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmallestSubsequenceOfDistinctCharacters.swift; sourceTree = "<group>"; };
 		8F4111232AC3F4D5001E0804 /* DecodedStringAtIndex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DecodedStringAtIndex.swift; sourceTree = "<group>"; };
@@ -4547,6 +4549,7 @@
 				8F3E094C30B95F3200384AE1 /* MaximumNumberofItemsFromSaleI.swift */,
 				8F3E094E30BAC5D600384AE1 /* MaximumNumberofItemsFromSaleII.swift */,
 				8F3E095030BC854300384AE1 /* ProcessRestrictedFriendRequests.swift */,
+				8F3E095230BD3DEA00384AE1 /* ApplyDiscountEverynOrders.swift */,
 			);
 			path = Problems;
 			sourceTree = "<group>";
@@ -5638,6 +5641,7 @@
 				8FB9B55F2A0BBF540073424E /* MaximumDepthOfBinaryTree.swift in Sources */,
 				8F6886A32EB092B800468A50 /* MakeArrayElementsEqualtoZero.swift in Sources */,
 				8FB9B4882A0BBF410073424E /* NumberOfIslands2.swift in Sources */,
+				8F3E095330BD3DEA00384AE1 /* ApplyDiscountEverynOrders.swift in Sources */,
 				8FB9B4832A0BBF3A0073424E /* TheKWeakestRowsInAMatrix.swift in Sources */,
 				8F8D2DAA2E94DF41007C8AC8 /* AvoidFloodinTheCity.swift in Sources */,
 				8FFE0F152C3097CE00EDC564 /* AllAncestorsofaNodeinaDirectedAcyclicGraph.swift in Sources */,

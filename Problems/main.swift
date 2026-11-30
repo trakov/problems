@@ -1,1 +1,1 @@
-ProcessRestrictedFriendRequests().tests()
+ApplyDiscountEverynOrders().tests()
