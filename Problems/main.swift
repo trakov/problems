@@ -1,1 +1,1 @@
-ApplyDiscountEverynOrders().tests()
+UglyNumberIII().tests()
