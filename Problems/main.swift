@@ -1,1 +1,1 @@
-UglyNumberIII().tests()
+SmallestStringWithSwaps().tests()
