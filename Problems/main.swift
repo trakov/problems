@@ -1,1 +1,1 @@
-SmallestStringWithSwaps().tests()
+FirstMatchingCharacterFromBothEnds().tests()
