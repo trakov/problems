@@ -1,1 +1,1 @@
-FirstMatchingCharacterFromBothEnds().tests()
+ResultingStringAfterAdjacentRemovals().tests()
