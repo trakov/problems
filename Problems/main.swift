@@ -1,1 +1,1 @@
-ResultingStringAfterAdjacentRemovals().tests()
+MinimumNumberofFoodBucketstoFeedtheHamsters().tests()
