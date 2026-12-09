@@ -1,1 +1,1 @@
-MinimumNumberofFoodBucketstoFeedtheHamsters().tests()
+MatchSubstringAfterReplacement().tests()
