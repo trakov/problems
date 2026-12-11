@@ -1,1 +1,1 @@
-ReplaceElementsinanArray().tests()
+SubsequenceAfterOneReplacement().tests()
