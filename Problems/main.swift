@@ -1,1 +1,1 @@
-SubsequenceAfterOneReplacement().tests()
+MaximumProductofThreeElementsAfterOneReplacement().tests()
