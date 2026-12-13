@@ -1,1 +1,1 @@
-MaximumProductofThreeElementsAfterOneReplacement().tests()
+ReplaceAllDigitswithCharacters().tests()
