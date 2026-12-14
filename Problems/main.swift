@@ -1,1 +1,1 @@
-ReplaceAllDigitswithCharacters().tests()
+CountFertilePyramidsinaLand().tests()
