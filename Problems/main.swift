@@ -1,1 +1,1 @@
-LongestNonDecreasingSubarrayAfterReplacingatMostOneElement().tests()
+LongestArithmeticSequenceAfterChangingAtMostOneElement().tests()
