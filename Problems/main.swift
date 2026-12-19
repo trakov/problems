@@ -1,1 +1,1 @@
-CheckIfStringIsaPrefixofArray().tests()
+MinimumCosttoDivideArrayIntoSubarrays().tests()
