@@ -1,1 +1,1 @@
-LongestArithmeticSequenceAfterChangingAtMostOneElement().tests()
+CheckIfStringIsaPrefixofArray().tests()

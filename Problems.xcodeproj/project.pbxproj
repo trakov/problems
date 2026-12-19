@@ -210,6 +210,8 @@
 		8F3E096930CFB4FC00384AE1 /* CountFertilePyramidsinaLand.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F3E096830CFB4FC00384AE1 /* CountFertilePyramidsinaLand.swift */; };
 		8F3E096B30D24D0500384AE1 /* LongestNonDecreasingSubarrayAfterReplacingatMostOneElement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F3E096A30D24D0500384AE1 /* LongestNonDecreasingSubarrayAfterReplacingatMostOneElement.swift */; };
 		8F3E096D30D3B1D300384AE1 /* LongestArithmeticSequenceAfterChangingAtMostOneElement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F3E096C30D3B1D300384AE1 /* LongestArithmeticSequenceAfterChangingAtMostOneElement.swift */; };
+		8F3E096F30D4EFD500384AE1 /* MinimumCosttoDivideArrayIntoSubarrays.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F3E096E30D4EFD500384AE1 /* MinimumCosttoDivideArrayIntoSubarrays.swift */; };
+		8F3E097130D71DE100384AE1 /* CheckIfStringIsaPrefixofArray.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F3E097030D71DE100384AE1 /* CheckIfStringIsaPrefixofArray.swift */; };
 		8F41111F2AC29FB7001E0804 /* RemoveDuplicateLetters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F41111E2AC29FB7001E0804 /* RemoveDuplicateLetters.swift */; };
 		8F4111212AC2A376001E0804 /* SmallestSubsequenceOfDistinctCharacters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F4111202AC2A376001E0804 /* SmallestSubsequenceOfDistinctCharacters.swift */; };
 		8F4111242AC3F4D5001E0804 /* DecodedStringAtIndex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F4111232AC3F4D5001E0804 /* DecodedStringAtIndex.swift */; };
@@ -1794,6 +1796,8 @@
 		8F3E096830CFB4FC00384AE1 /* CountFertilePyramidsinaLand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountFertilePyramidsinaLand.swift; sourceTree = "<group>"; };
 		8F3E096A30D24D0500384AE1 /* LongestNonDecreasingSubarrayAfterReplacingatMostOneElement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LongestNonDecreasingSubarrayAfterReplacingatMostOneElement.swift; sourceTree = "<group>"; };
 		8F3E096C30D3B1D300384AE1 /* LongestArithmeticSequenceAfterChangingAtMostOneElement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LongestArithmeticSequenceAfterChangingAtMostOneElement.swift; sourceTree = "<group>"; };
+		8F3E096E30D4EFD500384AE1 /* MinimumCosttoDivideArrayIntoSubarrays.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MinimumCosttoDivideArrayIntoSubarrays.swift; sourceTree = "<group>"; };
+		8F3E097030D71DE100384AE1 /* CheckIfStringIsaPrefixofArray.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckIfStringIsaPrefixofArray.swift; sourceTree = "<group>"; };
 		8F41111E2AC29FB7001E0804 /* RemoveDuplicateLetters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoveDuplicateLetters.swift; sourceTree = "<group>"; };
 		8F4111202AC2A376001E0804 /* SmallestSubsequenceOfDistinctCharacters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmallestSubsequenceOfDistinctCharacters.swift; sourceTree = "<group>"; };
 		8F4111232AC3F4D5001E0804 /* DecodedStringAtIndex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DecodedStringAtIndex.swift; sourceTree = "<group>"; };
@@ -4589,6 +4593,8 @@
 				8F3E096830CFB4FC00384AE1 /* CountFertilePyramidsinaLand.swift */,
 				8F3E096A30D24D0500384AE1 /* LongestNonDecreasingSubarrayAfterReplacingatMostOneElement.swift */,
 				8F3E096C30D3B1D300384AE1 /* LongestArithmeticSequenceAfterChangingAtMostOneElement.swift */,
+				8F3E096E30D4EFD500384AE1 /* MinimumCosttoDivideArrayIntoSubarrays.swift */,
+				8F3E097030D71DE100384AE1 /* CheckIfStringIsaPrefixofArray.swift */,
 			);
 			path = Problems;
 			sourceTree = "<group>";
@@ -4943,6 +4949,7 @@
 				8FB9B5892A0BBF5A0073424E /* ValidPalindrome2.swift in Sources */,
 				8F30CEF42B80A12C008B2544 /* FurthestBuildingYouCanReach.swift in Sources */,
 				8FB9B46A2A0BBF3A0073424E /* FindTheDistanceValueBetweenTwoArrays.swift in Sources */,
+				8F3E096F30D4EFD500384AE1 /* MinimumCosttoDivideArrayIntoSubarrays.swift in Sources */,
 				8F5683533021A03D00479A27 /* FindMissingElements.swift in Sources */,
 				8F7345762E52E7CC001DF5A3 /* TwoFourGame.swift in Sources */,
 				8F1631BB2F49A25A00D12D21 /* PrimeNumberofSetBitsinBinaryRepresentation.swift in Sources */,
@@ -5840,6 +5847,7 @@
 				8FBDAC282AFB520E009335A3 /* DetermineIfACellIsReachableAtAGivenTime.swift in Sources */,
 				8F8E52C12FF2431E001C35F8 /* NumberofStringsThatAppearasSubstringsinWord.swift in Sources */,
 				8F6C04272C68702800E16085 /* CounttheNumberofGoodNodes.swift in Sources */,
+				8F3E097130D71DE100384AE1 /* CheckIfStringIsaPrefixofArray.swift in Sources */,
 				8FFE0F192C3517F300EDC564 /* MinimumDifferenceBetweenLargestandSmallestValueinThreeMoves.swift in Sources */,
 				8F6663512FA340A700C0EAC5 /* MaximumPathScoreinaGrid.swift in Sources */,
 				8FB9B5982A0E20C90073424E /* RotateList.swift in Sources */,
