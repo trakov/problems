@@ -1,1 +1,1 @@
-MinimumCosttoDivideArrayIntoSubarrays().tests()
+SumofSubarrayRanges().tests()
