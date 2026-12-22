@@ -1,1 +1,1 @@
-CheckifanOriginalStringExistsGivenTwoEncodedStrings().tests()
+MinimumDeletionsforAtMostKDistinctCharacters().tests()
