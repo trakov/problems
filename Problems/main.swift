@@ -1,1 +1,1 @@
-MinimumDeletionsforAtMostKDistinctCharacters().tests()
+TotalAppealofAString().tests()

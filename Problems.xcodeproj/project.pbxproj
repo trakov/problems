@@ -215,6 +215,7 @@
 		8F3E097330D7FC3200384AE1 /* SumofSubarrayRanges.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F3E097230D7FC3200384AE1 /* SumofSubarrayRanges.swift */; };
 		8F3E097530D8E5F900384AE1 /* CheckifanOriginalStringExistsGivenTwoEncodedStrings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F3E097430D8E5F900384AE1 /* CheckifanOriginalStringExistsGivenTwoEncodedStrings.swift */; };
 		8F3E097730DB1A4600384AE1 /* MinimumDeletionsforAtMostKDistinctCharacters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F3E097630DB1A4600384AE1 /* MinimumDeletionsforAtMostKDistinctCharacters.swift */; };
+		8F3E097930DB9B9900384AE1 /* TotalAppealofAString.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F3E097830DB9B9900384AE1 /* TotalAppealofAString.swift */; };
 		8F41111F2AC29FB7001E0804 /* RemoveDuplicateLetters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F41111E2AC29FB7001E0804 /* RemoveDuplicateLetters.swift */; };
 		8F4111212AC2A376001E0804 /* SmallestSubsequenceOfDistinctCharacters.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F4111202AC2A376001E0804 /* SmallestSubsequenceOfDistinctCharacters.swift */; };
 		8F4111242AC3F4D5001E0804 /* DecodedStringAtIndex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F4111232AC3F4D5001E0804 /* DecodedStringAtIndex.swift */; };
@@ -1804,6 +1805,7 @@
 		8F3E097230D7FC3200384AE1 /* SumofSubarrayRanges.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SumofSubarrayRanges.swift; sourceTree = "<group>"; };
 		8F3E097430D8E5F900384AE1 /* CheckifanOriginalStringExistsGivenTwoEncodedStrings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckifanOriginalStringExistsGivenTwoEncodedStrings.swift; sourceTree = "<group>"; };
 		8F3E097630DB1A4600384AE1 /* MinimumDeletionsforAtMostKDistinctCharacters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MinimumDeletionsforAtMostKDistinctCharacters.swift; sourceTree = "<group>"; };
+		8F3E097830DB9B9900384AE1 /* TotalAppealofAString.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TotalAppealofAString.swift; sourceTree = "<group>"; };
 		8F41111E2AC29FB7001E0804 /* RemoveDuplicateLetters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoveDuplicateLetters.swift; sourceTree = "<group>"; };
 		8F4111202AC2A376001E0804 /* SmallestSubsequenceOfDistinctCharacters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmallestSubsequenceOfDistinctCharacters.swift; sourceTree = "<group>"; };
 		8F4111232AC3F4D5001E0804 /* DecodedStringAtIndex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DecodedStringAtIndex.swift; sourceTree = "<group>"; };
@@ -4604,6 +4606,7 @@
 				8F3E097230D7FC3200384AE1 /* SumofSubarrayRanges.swift */,
 				8F3E097430D8E5F900384AE1 /* CheckifanOriginalStringExistsGivenTwoEncodedStrings.swift */,
 				8F3E097630DB1A4600384AE1 /* MinimumDeletionsforAtMostKDistinctCharacters.swift */,
+				8F3E097830DB9B9900384AE1 /* TotalAppealofAString.swift */,
 			);
 			path = Problems;
 			sourceTree = "<group>";
@@ -5184,6 +5187,7 @@
 				8F3303792BFB4C0100E4C4F3 /* SumofAllSubsetXORTotals.swift in Sources */,
 				8FB9B45A2A0BBF340073424E /* CountSubarraysWithFixedBounds.swift in Sources */,
 				8FF20BD52C78E657002C9D49 /* ValidPalindromeIII.swift in Sources */,
+				8F3E097930DB9B9900384AE1 /* TotalAppealofAString.swift in Sources */,
 				8FCA79B32EBDCE7400A3EEC9 /* MaximizetheMinimumPoweredCity.swift in Sources */,
 				8FDE73D12EC5B60C00386ADF /* MaximumNumberofOperationstoMoveOnestotheEnd.swift in Sources */,
 				8F5683573024627E00479A27 /* SmallestDivisibleDigitProductI.swift in Sources */,
