@@ -1,1 +1,1 @@
-BulbSwitcherII().tests()
+ToggleLightBulbs().tests()
